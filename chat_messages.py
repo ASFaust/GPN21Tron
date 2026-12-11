@@ -1,7 +1,7 @@
 import random
 from concepts import gen  # creates random nouns like "magic lobster" or "gearbox-powered giraffe"
 
-def other_player_died_msg(player_name):
+def other_player_died_msg2(player_name):
     return random.choice([
         f"RIP {player_name} :(",
         f"{player_name} was a true {gen()}",
@@ -34,6 +34,9 @@ def other_player_died_msg(player_name):
         f"big oof for {player_name}. walls: 1, {player_name}: 0",
         f"{player_name} discovered the wall was load-bearing. for the round.",
     ])
+
+def other_player_died_msg(player_name):
+    return "AGzG Peter :D:D:D:D"
 
 def i_died_msg():
     return random.choice([
