@@ -364,6 +364,7 @@ int Board::pick_move_dir(unsigned int q,
         if (board[c] & alive_mask) continue;   // occupied by an alive bit
         possible[np++]  = d;
     }
+
     if (np == 0) return -1;          // boxed in: caller decides what to do
     if (np == 1) return possible[0]; // forced move, skip the rollouts
 

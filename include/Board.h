@@ -85,6 +85,8 @@ public:
                                              unsigned int max_depth,
                                              unsigned int seed);
 
+    std::vector<float> get_win_death_rates();
+
 private:
     unsigned int f(unsigned int x, unsigned int y) const;
 

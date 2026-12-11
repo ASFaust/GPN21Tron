@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/home/andreas/venv/bin/python /tmp/inspect.py)",
+      "Bash(python3 /tmp/inspect.py)",
+      "Bash(/home/andreas/venv/bin/python /tmp/inspect3.py)",
+      "Bash(python3 /tmp/inspect3.py)",
+      "Bash(/home/andreas/venv/bin/python /tmp/inspect4.py)",
+      "Bash(python3 /tmp/inspect4.py)"
+    ]
+  }
+}

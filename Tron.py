@@ -41,14 +41,30 @@ class Tron:
         #        best: sims=   80 depth= 375 W_WIN= 52.03 W_LOSS=-65.11 K= 0.604 W_PLAYERS= 84.166 W_FREE= 33.887
         # Experimental ones:
         #         best: sims=  280 depth= 107 W_WIN= 83.42 W_LOSS=-30.75 K= 0.018 W_PLAYERS= 27.069 W_FREE= 91.789
+        #      best: sims=  435 depth= 230 W_WIN= 48.81 W_LOSS=-10.07 K= 0.089 W_PLAYERS= 61.365 W_FREE= 40.998
+        #  {'num_sims': 1754, 'max_depth': 57, 'W_WIN': 35.25, 'W_LOSS': -45.45, 'K': -0.843, 'W_PLAYERS': 14.52, 'W_FREE': -26.909}
+        """
+        === top 10 by win rate (whole archive) ===
+        # 1 WR= 0.827 (15/24) | sims= 1754 depth=  57 W_WIN= 35.25 W_LOSS=-45.45 K=-0.843 W_PLAYERS= 14.520 W_FREE=-26.909
+        # 2 WR= 0.825 (15/24) | sims=  407 depth= 246 W_WIN= 32.11 W_LOSS=-38.36 K=-0.439 W_PLAYERS= 15.158 W_FREE= 76.585
+        # 3 WR= 0.825 (15/24) | sims=  407 depth= 246 W_WIN= 32.11 W_LOSS=-38.36 K=-0.439 W_PLAYERS= 15.158 W_FREE= 76.585
+        # 4 WR= 0.820 (12/24) | sims=  730 depth= 137 W_WIN=-12.90 W_LOSS=-60.82 K=-1.220 W_PLAYERS= 11.843 W_FREE= -6.031
+        # 5 WR= 0.808 (12/24) | sims=  252 depth= 397 W_WIN= 84.88 W_LOSS=-27.76 K= 0.419 W_PLAYERS=  4.100 W_FREE=-69.846
+        # 6 WR= 0.803 (12/24) | sims= 1613 depth=  62 W_WIN= 96.44 W_LOSS= 11.91 K= 0.012 W_PLAYERS= 53.471 W_FREE= 87.809
+        # 7 WR= 0.802 (9/24) | sims= 4167 depth=  24 W_WIN=-22.93 W_LOSS=-84.20 K= 0.454 W_PLAYERS= 29.485 W_FREE= -7.973
+        # 8 WR= 0.795 (13/24) | sims= 1370 depth=  73 W_WIN= 59.02 W_LOSS=-60.04 K=-1.964 W_PLAYERS= 45.303 W_FREE=-37.157
+        # 9 WR= 0.787 (13/24) | sims=  304 depth= 329 W_WIN=-63.69 W_LOSS=-75.10 K= 0.263 W_PLAYERS= 10.180 W_FREE= 43.415
+        #10 WR= 0.787 (13/24) | sims=  304 depth= 329 W_WIN=-63.69 W_LOSS=-75.10 K= 0.263 W_PLAYERS= 10.180 W_FREE= 43.415
+        """
+
         self.mcmc_params = dict(
-            num_sims=2000,
-            max_depth=400,
-            W_WIN=83.42,
-            W_LOSS=-30.75,
-            K=0.018,
-            W_PLAYERS=27.069,
-            W_FREE=91.789,
+            num_sims=10000,
+            max_depth=375,
+            W_WIN=52.03,
+            W_LOSS=-65.11,
+            K=0.604,
+            W_PLAYERS=84.166,
+            W_FREE=33.887,
         )
         threading.Thread(
             target=self._receiver_loop,
